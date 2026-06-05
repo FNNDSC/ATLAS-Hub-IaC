@@ -1,0 +1,24 @@
+name: Task Template
+description: A discrete unit of work
+type: task
+projects: ["FNNDSC/26"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is this task about?
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requirements
+      description: Acceptance criteria. Each item is a checkbox the doer can tick off as work progresses.
+      value: |
+        - [ ]
+        - [ ]
+        - [ ] create or modify e2e tests
+        - [ ] create or modify unit tests
+    validations:
+      required: true
